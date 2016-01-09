@@ -1,4 +1,4 @@
-Warum das alles ?
+#Warum das alles ?
 
 Beschaffung, Lagerung und Entsorgung von Medikamenten war für uns immer ein Problem. So lange ich denken kann, haben wir immer großen Aufwand betrieben “die Medikamente” in Ordnung zu halten. Sei es, dass es um abgelaufene Sachen ging. Oder irgendetwas vergessen wurde zu bestellen. Das von einem Medikament viel zu viel vorrätig war. Das zwei Packungen von demselben Produkt angebrochen waren. usw, usw.
 
@@ -10,7 +10,7 @@ Ich habe das deshalb so geregelt, weil ich aus meiner eigenen Erfahrung weiss, d
 
 Wenn Du die Bestandsverwaltung nicht benutzt, brauchst Du das hier alles nicht zu lesen.
 
-Bevor es losgeht
+##Bevor es losgeht
 
 Lass uns zusammen mal durchgehen, wie Medikamente in einer Pflegeeinrichtung im Allgemeinen gehandhabt werden. Du erhältst Medikamente für Deine Bewohner[innen] auf Anordnung eines Arztes. Diese Anordnungen (in Form eines Rezeptes) leitest Du an die Apotheke weiter. Von dort gelangen die Präparate dann irgendwie in Deine Einrichtung. Du musst für jede[n] Bewohner[in] einen eigenen Bestand führen. Außerdem kann es sein, dass der Arzt irgendwann mal ein Präparat von einem Hersteller A verordnet hat und dann doch ein "wirkstoffgleiches" Präparat von einem Hersteller B geliefert wurde. Es kann sogar vorkommen, dass dann die Darreichungsform ganz leicht abweicht (ursprünglich Tabletten, dann aber doch Dragees).
 
