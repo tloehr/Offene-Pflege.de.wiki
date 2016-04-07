@@ -1,3 +1,5 @@
+:with_toc_data
+
 #Warum das alles ?
 
 Beschaffung, Lagerung und Entsorgung von Medikamenten war für uns immer ein Problem. So lange ich denken kann, haben wir immer großen Aufwand betrieben “die Medikamente” in Ordnung zu halten. Sei es, dass es um abgelaufene Sachen ging. Oder irgendetwas vergessen wurde zu bestellen. Das von einem Medikament viel zu viel vorrätig war. Das zwei Packungen von demselben Produkt angebrochen waren. usw, usw.
