@@ -168,3 +168,60 @@ Wenn Du möchtest kannst Du noch ein konstantes Verfallsdatum für diesen Bestan
 Eine Bemerkung kannst auch noch hinterlegen, muss aber nicht sein.
 Falls Du das Einbuchungsmodul von der Verordnung oder dem Vorratsverzeichnis aus aufgerufen hast, dann steht [der Eigentümer|die Eigentümerin] dieses Bestandes bereits fest. Rufst Du die Einbuchung von der Medikamentenverwaltung aus auf, dann kannst Du bei jeder Buchung [den|die] Bewohner[in] ändern. Letzteres bietet sich an, wenn Du einmal die Woche eine große Menge von bestellten Medikamenten erhälst, die dann alle auf einen Rutsch für unterschiedliche Bewohner[innen] eingebucht werden müssen.
 Wenn Du einen Etikettendrucker eingerichtet hast kannst Du dir direkt Buchungsetiketten drucken lassen, ansonsten musst Du die Nummer von Hand auf die Packung schreiben.
+
+##Betäubungsmittel
+
+Die BtMVV[^](Betäubungsmittel-Verschreibungsverordnung) ist die Verordnung über das Verschreiben, die Abgabe und den Nachweis des Verbleibs von Betäubungsmitteln. Die Medikamente, um die es hier geht sind meist sehr starke Schmerzmittel oder Substitutionspräparate, die in der Suchttherapie eingesetzt werden. Wir nennen sie im Alltag meist BTMs. Bei allen BTMs besteht ein hohes Suchtpotential.
+
+Aufgrund der Vorschriften müssen wir auf besondere Vorgaben beim Umgang achten. Der Sinn an der Sache ist es, dass bei allen verwendeten BTM Medikamenten genau nachgewiesen werden kann, dass sie bestimmungsgemäß verwendet wurden.
+
+###Das BTM-Blatt
+
+Neben den üblichen Grundlagen, die bei allen Medikamenten gelten (ärztliche Verordnung, bewohnerbezogene Aufbewahrung und Vergabe) müssen wir hier vor allem die Aufzeichnungspflichten beachten. Dazu führen wir, neben den Eintragungen in OPDE, noch zusätzlich ein BTM Blatt. Sie finden dieses Blatt in der Download Sektion auf der OPDE Webseite.
+
+Bei uns in der Einrichtung haben wir gute Erfahrungen damit gemacht, dieses Dokument beidseitig auf einem Farb-Laser auszudrucken. Wir verwenden dazu weißes 160g Papier.
+
+![Beispiel des BTM-Blattes (Stand 09-2014) ](https://dl.dropboxusercontent.com/u/167931/opdedoc/btm-opde-0914.png)
+
+Bitte beachten Sie beim Ausfüllen des Blattes die folgende Anleitung. Die eingekreisten Zahlen entsprechen den Zahlen in der nachfolgenden Aufzählung.
+
+####Vorderseite
+1. Hierhin schreiben Sie den Handelsnamen des Medikamentes. So wie er auf der Packung steht. 
+2. Bitten den Bewohnernamen hier eintragen. 
+3. In OPDE steht die BW-Kennung meist in eckigen Klammern hinter den Bewohnernamen. Sie ist dreistellig und sieht ungefähr so aus: BM2 
+4. Schreiben Sie hier den Namen des verordnenden Arztes hin.
+5. Schreiben Sie die zugehörige Verordnung (in Kurzform, z.B. so 1 - 0 - 1) auf.
+6. Hierher schreibsen Sie die Verordnungs-Nummer, so wie sie in OPDE angezeigt wird. Sie steht in eckigen Klammern auf der linken Seite.
+7. Hierhin kommt der Name der Apotheke, die das Medikament geliefert hat. 
+8. Alle Blätter müssen durchgehend nummeriert werden. Bei einem neuen Medikament fangen Sie immer eine neue Serie an. Also mit Blatt 1. Alle folgenden Blätter werden jeweils um 1 erhöht. Also das nächste Blatt hat dann 2, das nächste 3 und so weiter. Die Regeln für ein neues Blatt sind etwas umfangreicher. Lesen Sie hierzu bitte den Abschnitt (neuesbtmblatt).
+9. Wenn eine neue Lieferung kommt oder eine Dosis entnommen wurde, dann schreiben Sie das jeweilige Datum in die Spalte (9)
+10. Schreiben Sie hierhin, wieviel geliefert wurde (Eingang).
+11. Die entnommene Menge kommt in dieser Spalte. Es gilt (auch bei Spalte 10) immer die Einheit, die bei Punkt (19) angekreuzt wurde.
+12. Wenn Sie ein neues Blatt beginnen, und es nicht das erste Blatt aus dieser Serie ist, dann schreibst Du die End-Summe des vorherigen Blattes in diese Zelle. 
+13. Wenn Du irgendetwas hinzugefügt oder entnommen hast, dann rechnest Du noch aus, wie viel Du jetzt insgesamt von dem Medikament hast und schreibst die Summe in diese Spalte. 
+14. Wenn Du eine Packung einbuchst, anbrichst oder abschließt, dann schreibst Du hier die Bestandsnummer aus OPDE hin. Diese Nummer steht auf jeder Packung.
+15. Wenn die Packung eingebucht wird, kreuzt Du den grünen Kreis an. Wird sie angebrochen, dann den gelben. Bei Abschluss bitte den roten Kreis.
+16. Hier zeichnest Du Deine Eintragung ab. 
+17. Wenn Du eine neue Lieferung erhalten hast, dann musst Du in diese Spalte die Rezeptnummer des BTM Rezeptes eintragen. Die Rezeptnummer steht fett gedruckt im unteren, rechten Viertel des Rezeptes. Im Beispiel ist sie lila markiert.
+18. Wenn das Blatt vollgeschrieben ist, schreibst Du die End-Summe in diese Zelle.
+19. Bitte kreuz hier noch an, in welcher Einheit dieses BTM angewendet wird.
+20. Neuerdings haben wir mehrfach flüssige BTMs. Das hat uns bei den Aufzeichnungen vor größere Probleme gestellt. Die Vergabe ist bei dieser Darreichungsform (im Vergleich zu Tabletten) deutlich schwieriger und ungenauer. Um sicher zu stellen, dass die Blätter so korrekt wie möglich geführt werden haben wir bei uns zwei Massnahmen ergriffen. Zum einen verwenden wir zur Abmessung Labor-Pipetten mit Peläusball. Diese Pipetten sind sehr genau. Weiterhin wiegen wir die Flasche nach jeder Entnahme und schreiben das jeweilige Gewicht mit auf das BTM-Blatt. So fallen Fehler sofort auf. Die Gewichte schreibst Du in diese Spalte. Falls es sich um feste Darreichungsformen handelt, kann diese Spalte leer bleiben.
+
+####Rückseite {#rueckseitebtm}
+1. Wenn Du ein Blatt abschliesst, dann muss die verantwortliche Pflegefachkraft oder die Stationsleitung die Richtigkeit der Angaben prüfen und hier dokumentieren.
+2. Einmal im Monat (am besten im Rahmen einer Visite) muss der zuständige, behandelnde Arzt den aktuellen Bestand und unsere Aufzeichnungen prüfen und hier gegenzeichnen.
+
+####Was geschieht mit den BTMs nachdem unser Auftrag beendet ist ?
+Nach dem Ableben eine[s|r] Bewohner[in] dürfen Du die BTMs nicht den Angehörigen übergeben. Erben oder nicht, das spielt hier keine Rolle. Diese BTMs müssen unbedingt an die Apotheke oder den Arzt zurück gegeben werden zur Vernichtung. Diese Rückgabe muss mit Stempel, Datum und Unterschrift auf dem letzten BTM Blatt bestätigt werden. Gleiches gilt für abgesetzte BTMs.
+
+Falls [der|die] Bewohner[in] auszieht, dann musst Du den verordneten Arzt fragen, was mit den noch vorhandenen BTMs geschehen soll. Wenn Du sie jemanden mitgeben sollst, dann muss die exakte, übergebene Menge von dieser Person mit Datum und Unterschrift schriftlich bestätigt werden. Am besten erfolgt die Übergabe unter Zeugen, die ebenfalls mit ihrer Unterschrift bestätigen. Das kann alles auf dem letzten BTM Blatt unterschrieben werden. Gib niemals die beschriebenen BTM Blätter mit.
+
+Alle BTM Aufzeichnungen müssen mindestens 3 Jahre nach der letzten Eintragung aufbewahrt werden. Somit müssen diese Dokumente in der Einrichtung verbleiben.
+
+![Beispiel des BTM-Blattes (Stand 09-2014) ](https://dl.dropboxusercontent.com/u/167931/opdedoc/prescription-id-de.png)
+
+
+###Wann fängt man ein neues Blatt an ?
+Über diesen Punkt gibt es immer wieder Verwirrungen. Der einfachste Fall ist sicherlich, **wenn das Blatt voll geschrieben** ist. Dann wird **auf dem alten Blatt** der Übertrag in das Feld 18 eingetragen und ebenfalls die Unterschrift in dieselbe Zeile gesetzt. **Auf dem neuen Blatt** schreiben Sie alle Einträge in der Kopfzeile wieder rein. 
+
+ Bei einer Verordnungsänderung schließt Du das Blatt ab und beginnst ein neues. Dabei bleibt die laufende Nummerierung aber intakt. In diesem Fall erhöhst Du die laufende Nummer um eins. Diese Regel dient dazu, dass es hinterher bei Nachkontrollen der BTM Blätter leichter ist die Entwicklung der Verordnungen im Blick zu behalten. Es kann aber vorkommen (wenn auch selten), dass ein BTM bei eine[m|r] Bewohner[in] in mehreren Verordnungen benutzt wird. Zum Beispiel bei einer Regelverodnung, die um zusätzliche Bedarfsverordnungen erweitert wurde. In diesem Fall solltest Du einfach ein Blatt für alle Verordnungen führen, sonst ist das hinterher viel zu verwirrend.
